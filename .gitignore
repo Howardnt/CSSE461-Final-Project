@@ -1,0 +1,7 @@
+yolov10/
+ByteTrack/
+__pycache__/
+*.pyc
+*.pt
+output_medium.mp4
+output.mp4

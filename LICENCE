@@ -1,0 +1,13 @@
+This project utilizes open-source code from two repositories:
+
+1. YOLOv10 (Detection)
+Source: https://github.com/THU-MIG/yolov10
+License: GNU AGPL-3.0 License
+(A copy of the AGPL-3.0 License can be found at the source repository).
+
+2. ByteTrack (Association)
+Source: https://github.com/ifzhang/ByteTrack
+License: MIT License
+(A copy of the MIT License can be found at the source repository).
+
+The custom integration script (main_tracking.py) was written for a class project at Rose-Hulman Institute of Technology.
